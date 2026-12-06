@@ -8,8 +8,10 @@
   </a>
 </p>
 
+<h3 align="center">Languages and Tools</h3>
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/chonlathep-tanpanich-03897a449/">
-    <img src="https://img.shields.io/badge/LinkedIn-Chonlathep%20Tanpanich-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn badge" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=blender,figma,pr,ps,js,py,html,css" />
   </a>
 </p>
