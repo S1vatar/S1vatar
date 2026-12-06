@@ -5,8 +5,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/chonlathep-tanpanich-03897a449/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="48" />
-  </a>
-</p>
 
 <h3 align="center">Tools and Languages</h3>
 
